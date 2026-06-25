@@ -1,0 +1,560 @@
+﻿text,label
+"Halo, perkenalkan nama saya Andi, I'm a software developer from Jakarta.",1
+"Hai guys, gue Rina, mahasiswa informatika di Bandung, nice to meet you all.",1
+"Selamat pagi, nama saya Budi, kerja sebagai data analyst di Surabaya.",1
+"Hai, saya Dian dari Medan, I work as a UI designer di startup sini.",1
+"Hello, perkenalkan saya Eka, kuliah di UGM jurusan teknik informatika.",1
+"Halo semuanya, gue Tono dari Solo, sekarang kerja di Bali sebagai web developer.",1
+"Hey, nama saya Fajar, mahasiswa ITB, hobi coding dan main game.",1
+"Hai, saya Gita, freelance writer dari Yogyakarta, I love writing articles.",1
+"Selamat sore, saya Hendra, network engineer di Jakarta, salam kenal ya.",1
+"Hi, nama saya Indah dari Semarang, I'm a content creator di YouTube.",1
+"Halo, gue Joko, mahasiswa DKV di Bandung, suka desain dan editing.",1
+"Hai semuanya, saya Kiki, designer di startup Jakarta, nice to meet you.",1
+"Selamat malam, perkenalkan saya Maya, data scientist di Jakarta, I enjoy working with AI.",1
+"Hi, I'm Nisa from Malang, currently studying computer science di Universitas Brawijaya.",1
+"Halo, gue Okta, mahasiswa semester 5 di UNPAD, jurusan sistem informasi.",1
+"Hai, nama saya Prastyo, backend developer dari Yogyakarta, I code in Python and Go.",1
+"Hello, saya Rizky dari Padang, sekarang kerja di Jakarta sebagai mobile developer.",1
+"Selamat siang, saya Sinta dari Medan, graphic designer yang suka illustration.",1
+"Halo everyone, nama saya Teguh, fresh graduate dari ITS, I'm looking for a job.",1
+"Hai, gue Ulya, mahasiswi kedokteran di UI, semoga bisa jadi dokter yang baik.",1
+"Hi, nama saya Vina dari Makassar, content strategist di perusahaan tech.",1
+"Selamat pagi, saya Wawan, system admin di Bandung, I manage servers here.",1
+"Halo, saya Yanti, marketing manager di Jakarta, nice to know you all.",1
+"Hey guys, gue Zaki, mahasiswa teknik elektro di ITB, hobby is electronics.",1
+"Hai, nama saya Arief, full stack developer dari Semarang, I build web apps.",1
+"Hello, perkenalkan saya Bela, UI/UX designer di Surabaya, senang berkenalan.",1
+"Selamat sore, saya Dani dari Bali, seorang chef yang suka masak.",1
+"Halo, gue Evi, mahasiswi akuntansi di UNAIR, I'm good with numbers.",1
+"Hai semuanya, nama saya Fadil, data engineer di Jakarta, I work with big data.",1
+"Hi everyone, I'm Gita from Bogor, kerja sebagai QA engineer di startup.",1
+"Selamat malam, saya Hadi, mobile developer dari Yogyakarta, I build Android apps.",1
+"Halo, nama saya Intan dari Palembang, copywriter yang kreatif.",1
+"Hai, gue Jaya, mahasiswa informatika di Undip, suka ngoding Python.",1
+"Hello, saya Kevin, frontend developer dari Bandung, I use React and Vue.",1
+"Selamat pagi, perkenalkan saya Laras, product manager di Jakarta, I love my job.",1
+"Halo, nama saya Mega dari Malang, photographer yang suka landscape.",1
+"Hai, gue Nanda, mahasiswa teknik informatika di UGM, interested in machine learning.",1
+"Hi, perkenalkan saya Oki, DevOps engineer dari Surabaya, I manage cloud infrastructure.",1
+"Selamat siang, saya Putri dari Medan, graphic designer yang suka typography.",1
+"Halo guys, nama saya Rendy, backend developer di Jakarta, I code in Java.",1
+"Hai, gue Sari, mahasiswi DKV di ITB, I love creating digital art.",1
+"Hello everyone, I'm Tika dari Lampung, content creator yang aktif di social media.",1
+"Selamat sore, saya Ujang dari Bandung, seorang mekanik yang jago service mobil.",1
+"Halo, nama saya Viona dari Manado, HR di perusahaan Jakarta, nice to meet you.",1
+"Hai semuanya, gue Wandi, data analyst di Yogyakarta, I analyze business data.",1
+"Hi, perkenalkan saya Yola, event organizer dari Bali, I plan events for a living.",1
+"Selamat malam, nama saya Zainal dari Pontianak, software engineer yang suka open source.",1
+"Halo, saya Annisa dari Aceh, mahasiswi kedokteran yang rajin belajar.",1
+"Hai, gue Bambang dari Jakarta, seorang arsitek yang suka design bangunan.",1
+"Hello, nama saya Citra dari Balikpapan, teacher yang mengajar anak-anak.",1
+"Selamat pagi, perkenalkan saya Dimas, mobile developer dari Semarang, I build iOS apps.",1
+"Halo, saya Eka dari Banjarmasin, UX researcher yang suka user interview.",1
+"Hai guys, gue Farhan, mahasiswa statistika di UI, I love data analysis.",1
+"Hi everyone, I'm Gita from Solo, digital marketer yang handal.",1
+"Selamat siang, perkenalkan saya Ilham dari Pekanbaru, translator yang bisa 3 bahasa.",1
+"Halo, nama saya Jihan dari Tangerang, makeup artist yang sudah berpengalaman.",1
+"Hai, gue Kurniawan, network engineer di Bandung, I configure routers and switches.",1
+"Hello, saya Lina dari Batam, pharmacist yang bekerja di apotek.",1
+"Selamat sore, perkenalkan saya Mahendra dari Jambi, seorang pilot yang suka terbang.",1
+"Halo semuanya, nama saya Nadia dari Serang, content writer yang produktif.",1
+"Hai, gue Oki, mahasiswa teknik sipil di ITB, interested in structural engineering.",1
+"Hi, perkenalkan saya Priscilla dari Bogor, data analyst yang detail-oriented.",1
+"Selamat malam, saya Raka dari Cirebon, game developer yang passion di gaming.",1
+"Halo, nama saya Selvi dari Banten, seorang nurse yang care dengan pasien.",1
+"Hai guys, gue Taufik, kerja di Jakarta sebagai project manager.",1
+"Hello everyone, I'm Winda dari Sukabaya, chef yang specializes in Indonesian food.",1
+"Selamat pagi, perkenalkan saya Yudhi dari Purwokerto, teacher yang mengajar SD.",1
+"Halo, saya Zara dari Cimahi, mahasiswi arsitektur yang suka sketching.",1
+"Hai, gue Aldi dari Kediri, seorang mechanic yang handal.",1
+"Hi, nama saya Bunga dari Probolinggo, dancer yang aktif di komunitas seni.",1
+"Selamat siang, perkenalkan saya Chandra dari Madiun, barber yang sudah lama.",1
+"Halo, gue Dini dari Pasuruan, mahasiswi farmasi yang rajin ke kampus.",1
+"Hai semuanya, nama saya Erwin dari Blitar, seorang welder yang skilled.",1
+"Hello, saya Fira dari Tulungagung, tailor yang bisa bikin baju custom.",1
+"Selamat sore, perkenalkan saya Guntur dari Trenggalek, farmer yang suka bertani.",1
+"Halo, nama saya Hana dari Nganjuk, seorang potter yang artistic.",1
+"Hai, gue Ivan dari Kediri, mahasiswa peternakan yang suka beternak.",1
+"Hi everyone, I'm Jesti from Jombang, fisherman yang setiap hari melaut.",1
+"Selamat malam, perkenalkan saya Khusnul dari Ngawi, herbalist yang paham tanaman obat.",1
+"Halo, saya Lestari dari Magetan, weaver yang membuat kain tradisional.",1
+"Hai guys, gue Maya dari Ponorogo, batik maker yang kreatif.",1
+"Hello, nama saya Nuroh dari Pacitan, potter yang sudah lama menekuni.",1
+"Selamat pagi, perkenalkan saya Onny dari Bojonegoro, miner yang bekerja di tambang.",1
+"Halo semuanya, gue Pita dari Tuban, salt farmer yang menghasilkan garam.",1
+"Hai, nama saya Qori dari Lamongan, fisherman yang punya banyak pengalaman.",1
+"Hi, perkenalkan saya Reno dari Gresik, teacher yang mengajar SMA.",1
+"Selamat siang, saya Sari dari Sidoarjo, nurse yang bekerja di rumah sakit.",1
+"Halo, gue Tono dari Mojokerto, mechanic yang jago service motor.",1
+"Hai, nama saya Ulfa dari Bangkalan, tailor yang membuat gamis.",1
+"Hello everyone, I'm Vero dari Sumenep, farmer yang mengelola sawah.",1
+"Selamat sore, perkenalkan saya Wira dari Pamekasan, herbalist yang membuat jamu.",1
+"Halo, saya Xena dari Sampang, weaver yang membuat tenun.",1
+"Hai semuanya, gue Yuda dari Bondowoso, miner yang bekerja keras.",1
+"Hi, nama saya Zaki dari Situbondo, fisherman yang setia laut.",1
+"Selamat malam, perkenalkan saya Auli dari Banyuwangi, chef yang suka kuliner.",1
+"Halo, gue Bisma dari Karanganyar, seorang pilot yang suka travel.",1
+"Hai guys, nama saya Clara dari Sragen, pharmacist yang peduli kesehatan.",1
+"Hello, perkenalkan saya Dimas dari Wonogiri, seorang lawyer yang adil.",1
+"Selamat pagi, saya Ella dari Klaten, seorang accountant yang teliti.",1
+"Halo semua, gue Nanda dari Jakarta, kamu udah makan belum?",0
+"Hai, kok error sih programnya? ga bisa jalan",0
+Gimana cara install Python di Windows ya? ada yang tau?,0
+Game mobile apa yang lagi populer sekarang?,0
+Menurut kalian bagusan React atau Vue?,0
+Ada yang tau cafe enak di Bandung?,0
+"Baru nonton film bagus nih, recommended banget!",0
+"Cuaca hari ini panas banget ya, gerah deh",0
+Makan siang apa ya hari ini? bingung nih,0
+Lagi bingung mau pilih jurusan kuliah,0
+"WiFi kos lambat banget, bete deh",0
+Harga laptop gaming sekarang mahal banget ya,0
+"Baru beli sepatu baru, seneng banget!",0
+Kemarin ke Ancol seru banget lho,0
+Kok HP gue nge-lag ya main game,0
+Ada rekomendasi serial Netflix gak?,0
+"Besok ada deadline tugas nih, stress!",0
+Makan padang mana yang paling enak di Jakarta?,0
+Gimana cara reset password GitHub ya? lupa password,0
+"Baru install VS Code, tapi extension-nya gimana ya?",0
+Lagi dengerin lagu apa nih temen-temen?,0
+Weekend mau kemana nih ada rencana?,0
+"Cuaca hujan terus minggu ini, males keluar",0
+Kapan ya libur semester depan? udah ga tahan,0
+Ada yang bisa bantu bug ini gak? udah stuck,0
+"Anjay, mantap dah hasilnya!",0
+"Santai aja kali, jangan stress berlebihan",0
+Wkwkwk kocak banget lo ceritanya,0
+Otw ke tempat nongkrong nih ada yang mau ikut?,0
+Siapa yang udah nonton film baru?,0
+"BT nih, lagi error terus codenya",0
+Makan bakso yuk! lapar nih,0
+Gimana kabar semuanya? apa kabar?,0
+Lagi rajin-rajinnya nih belajar buat ujian,0
+"Baru aja bangun, masih ngantuk berat",0
+"Kemana aja lo, lama gak ketemu nih",0
+Jangan lupa bayar listrik ya bulan ini,0
+"Baru dapet gajian, seneng!",0
+Kapan kumpul lagi ya? kangen nih,0
+"Aduh, telat nih bangunnya telat lagi",0
+"Cuaca hari ini adem banget, enak buat tidur",0
+Makan mie ayam enak gak ya yang di depan kos?,0
+"Besok ujian, masih belum belajar sama sekali",0
+"Lagi cari kerja nih, doain ya semuanya",0
+"Baru beli mouse baru, enak banget dipakenya",0
+Game apa yang seru buat dimainkan weekend ini?,0
+Gimana cara bikin website ya yang responsive?,0
+Wisata ke Bali kapan ya bisa kesana?,0
+Lagi pusing nih mikirin tugas akhir,0
+"Baru makan nasi goreng, enak banget!",0
+Kapan ya bisa WFH lagi? males ke kantor,0
+Kok lambat banget internetnya? bikin kesel,0
+"Mau beli motor baru nih, saran dong motor apa?",0
+Wkwkwk gue ketawa terus nih nonton komedi,0
+"Anjir, panas banget cuacanya hari ini",0
+Udah makan belum kalian? jangan lupa makan,0
+"Lagi cari referensi skripsi nih, stuck banget",0
+Kapan main bareng lagi? lama ga main,0
+Mantap jiwa dah hasil karyanya!,0
+"Baru install game baru, seru banget!",0
+"Kemarin jalan-jalan ke mall, rame banget orangnya",0
+Gimana cara upload ke GitHub ya? ga bisa push,0
+Kapan ya gajian lagi? dompet tipis nih,0
+Lagi stuck nih di bug ini udah 2 jam,0
+Makanan favorit kalian apa? share dong,0
+"Wah, keren banget desainnya!",0
+"Baru beli baju baru, ganteng deh",0
+Bosen nih di rumah terus ga kemana-mana,0
+Ada yang mau nongkrong gak? jam 7,0
+"Besok kerja lagi, semangat!",0
+"Lagi dengerin podcast nih, seru banget",0
+Wkwkwk kocak abis ceritanya!,0
+Hape gue lowbat terus nih harus charge terus,0
+Mau liburan kemana ya akhir tahun ini?,0
+Kapan ya bisa ketemu lagi? kangen nih,0
+"Aduh, tadi jatuh dari motor sakit banget",0
+Game mobile apa yang recommended buat dimainkan?,0
+"Baru beli voucher game, murah banget!",0
+Makan apa ya buat makan malam? bingung,0
+Wisata alam mana yang bagus di Jawa? rekomendasi dong,0
+Lagi rajin olahraga nih biar sehat,0
+"Baru dapet kabar baik, alhamdulillah!",0
+Kapan wisuda ya? udah ga sabar,0
+"Mantap, hasilnya bagus banget!",0
+"Baru beres pindahan, capek banget",0
+Lagi cari tempat kost nih yang murah,0
+"Anjay, keren parah videonya!",0
+Udah coba cara yang mana aja? kok masih error,0
+Makan nasi padang yuk! lapar nih,0
+Gimana cara belajar coding yang efektif ya?,0
+Wkwkwk kocak lo ceritanya,0
+Kapan ya bisa traveling lagi? kangen jalan-jalan,0
+Lagi sibuk banget nih kerjaan numpuk,0
+"Baru nonton anime, seru banget!",0
+Hape gue lemot parah harus ganti baru,0
+Kapan ya bisa upgrade laptop? uangnya kurang,0
+"Mantap, gue suka banget!",0
+Wisata ke Lombok kapan ya? pengen ke sana,0
+Lagi cari resep masakan nih yang gampang,0
+"Baru beli headphone baru, suaranya jernih banget!",0
+"Halo kakak kakak, perkenalkan saya Andi, anggota baru di sini, mohon bimbingannya.",1
+"Hai semuanya, baru gabung nih, nama saya Rina, salam kenal ya.",1
+"Salam kenal, saya Budi dari komunitas sebelah, baru join grup ini.",1
+"Halo semua, saya Dian, member baru, tolong arahannya ya.",1
+"Hai guys, perkenalkan nama saya Eka, baru bergabung nih, semoga betah.",1
+"Halo kakak, saya Fajar, anggota baru, masih belajar banyak nih.",1
+"Hai teman teman, nama saya Gita, baru gabung discord ini, senang bisa di sini.",1
+"Selamat malam, saya Hendra, new member here, mohon bantuannya.",1
+"Halo semuanya, gue Indah, baru join kemarin, ada yang bisa bantu saya?",1
+"Hai, nama saya Joko, member baru nih, salam kenal semua.",1
+"Halo kakak, perkenalkan saya Kiki, baru gabung, masih noob banget.",1
+"Hai guys, saya Maya, anggota baru, minta bimbingannya ya senior.",1
+"Halo, gue Nisa, baru join server ini, kenalan yuk.",1
+"Hai semuanya, nama saya Okta, member baru, tolong bantuannya ya.",1
+"Halo teman teman, perkenalkan saya Prastyo, baru gabung nih, semoga cocok.",1
+"Hai, saya Rizky, anggota baru, masih banyak yang harus dipelajari.",1
+"Halo everyone, gue Sinta, baru join, salam kenal ya semuanya.",1
+"Hai kakak, nama saya Teguh, member baru di sini, mohon arahannya.",1
+"Halo semuanya, saya Ulya, baru gabung nih, senang bisa kenal kalian semua.",1
+"Hai, perkenalkan saya Vina, anggota baru, masih perlu banyak belajar.",1
+"Hai, Andi dari Bandung.",1
+"Halo, Rina. Mahasiswa IT.",1
+"Hi, Binta dari Surabaya.",1
+"Hai, saya Doni, developer.",1
+"Halo, Eka. Designer.",1
+"Hi, Fajar dari Semarang.",1
+"Hai, Gita. Freelance writer.",1
+"Halo, Hendra. Network admin.",1
+"Hi, Indah dari Medan.",1
+"Hai, Joko. Mahasiswa DKV.",1
+"Halo, Kiki dari Yogyakarta.",1
+"Hi, saya Lina, content creator.",1
+"Hai, Mega dari Malang.",1
+"Halo, Nanda. Data analyst.",1
+"Hi, Oki dari Surabaya.",1
+"Hai, nama saya Arif, backend developer, pake Go dan Docker buat microservices.",1
+"Halo, gue Bima, frontend developer, React TypeScript semua.",1
+"Hi, perkenalkan saya Candra, DevOps engineer, manage Kubernetes cluster.",1
+"Hai semuanya, saya Dani, full stack developer, Next.js dan PostgreSQL.",1
+"Halo, nama saya Edo, mobile developer, Flutter dan Firebase.",1
+"Hai, gue Fariz, data engineer, daily pakai Apache Spark dan Airflow.",1
+"Hello, saya Gilang, ML engineer, deep learning PyTorch TensorFlow.",1
+"Hai, nama saya Hadi, SRE di startup, manage production server.",1
+"Halo, perkenalkan saya Irfan, security engineer, penetration testing.",1
+"Hi, gue Jodi, blockchain developer, Solidity dan Web3.",1
+"Hai semuanya, saya Kevin, cloud architect, AWS GCP Azure.",1
+"Halo, nama saya Lia, QA automation, Selenium Cypress Playwright.",1
+"Hai, saya Medi, embedded systems engineer, C dan Rust.",1
+"Hello everyone, gue Nabil, game developer, Unreal Engine C++.",1
+"Hai, perkenalkan saya Ojan, site reliability, Prometheus Grafana.",1
+"Hai, nama saya Andi, suka ngoding dan main game.",1
+"Halo, saya Rina dari Bandung, hobi baca novel.",1
+"Hi, gue Budi, masih belajar nih soal programming.",1
+"Hai semuanya, nama saya Dian, suka desain dan foto foto.",1
+"Halo, saya Eka dari Jakarta, lagi belajar coding.",1
+"Hai, perkenalkan saya Fajar, tertarik sama teknologi.",1
+"Halo everyone, gue Gita, suka nonton anime dan dengerin musik.",1
+"Hi, nama saya Hendra, lagi eksplor dunia programming.",1
+"Hai, saya Indah dari Semarang, suka traveling.",1
+"Halo, gue Joko, masih baru nih belajar soal AI.",1
+"Hai temen temen, jenengku Andi, kuliah nang UGM, salam kenal ya.",1
+"Halo sadayana, urang teh Rina ti Bandung, perkenalan heula.",1
+"Hai, aku Budi, wong Solo, kerja di Jakarta sekarang.",1
+"Halo, jenengku Dian, asli Suroboyo, sekarang freelance.",1
+"Hai, aku Eka, orang Medan nih, pindah ke Bali.",1
+"Halo semuanya, gue Fajar, asli Bogor, sekarang di Jakarta.",1
+"Hai, nama saya Gita, cewek Bandung, suka ngoding.",1
+"Halo, aku Hendra, wong Jawa, kerja di startup.",1
+"Hai, perkenalkan Indah, asli Padang, kuliah di UI.",1
+"Halo, gue Joko, orang Surabaya, hobi main game.",1
+"Hai, nama saya Yohanes dari Jayapura, mahasiswa IT.",1
+"Halo, perkenalkan saya Kartika dari Samarinda, content creator.",1
+"Hi, gue Hendrik dari Manado, software developer.",1
+"Hai semuanya, saya Mercy dari Ambon, graphic designer.",1
+"Halo, nama saya Budi Santoso dari Solo, backend developer.",1
+"Hai, perkenalkan saya Dewi Kusuma dari Yogyakarta, data analyst.",1
+"Hello, saya Rizal dari Banjarmasin, mobile developer.",1
+"Hai, gue Maharani dari Bandung, UI/UX designer.",1
+"Halo, nama saya Gunawan dari Semarang, network engineer.",1
+"Hi, perkenalkan saya Citra Lestari dari Medan, teacher.",1
+"Hai, saya Aditya Pratama dari Jakarta, full stack developer.",1
+"Halo semuanya, gue Nurul Hidayah dari Surabaya, pharmacist.",1
+"Hai, nama saya Fernando dari Batam, system administrator.",1
+"Hello, perkenalkan saya Intan Permata dari Palembang, copywriter.",1
+"Hai, gue Ahmad Fauzi dari Malang, student di UB.",1
+"Halo, saya Patricia dari Tangerang, HR manager.",1
+"Hi, nama saya Rangga dari Cirebon, game developer.",1
+"Hai, perkenalkan saya Larasati dari Solo, event organizer.",1
+"Halo everyone, gue Dimas Saputra dari Bogor, cloud engineer.",1
+"Hai, nama saya Sekar dari Madiun, freelance illustrator.",1
+"Hi everyone, I'm Andi, currently working as a software engineer di Jakarta startup.",1
+"Halo, gue Rina, I study computer science di UI, nice to meet you all.",1
+"Hey, Budi here, I'm a data analyst yang suka Python dan SQL.",1
+"Hai semuanya, saya Dian, frontend developer, I love React and TypeScript.",1
+"Hello, perkenalkan saya Eka, I'm a content writer yang aktif di Medium.",1
+"Halo, nama saya Fajar, currently learning machine learning, I use TensorFlow.",1
+"Hi, gue Gita, UI designer yang handal, I also do motion graphics.",1
+"Hai, I'm Hendra from Surabaya, backend developer, I code in Java and Go.",1
+"Halo everyone, nama saya Indah, I'm a digital marketer dari Bandung.",1
+"Hey, Joko here, mobile developer, I build apps with Flutter and Dart.",1
+"Hai, nama saya Rina, dokter umum di rumah sakit daerah.",1
+"Halo, perkenalkan saya Budi, arsitek yang suka desain modern.",1
+"Hi, gue Dian, chef di restoran Indonesia di Bali.",1
+"Hai semuanya, saya Eka, guru SMA jurusan IPA di Bandung.",1
+"Halo, nama saya Fajar, pilot garuda yang suka traveling.",1
+"Hai, perkenalkan saya Gita, apoteker di apotek kimia farma.",1
+"Hello, saya Hendra, mekanik mobil di bengkel resmi Toyota.",1
+"Hai, gue Indah, akuntan di kantor pajak Jakarta.",1
+"Halo, nama saya Joko, petani organik di Lembang.",1
+"Hi, perkenalkan saya Kiki, fotografer profesional.",1
+"Hai semuanya, saya Lina, perawat di RSUD Surabaya.",1
+"Halo, gue Maya, penulis novel yang sudah terbit 3 buku.",1
+"Hai, nama saya Nanda, notaris di Semarang.",1
+"Hello, perkenalkan saya Oki, pengusaha kuliner frozen food.",1
+"Hai, saya Putri, konsultan HRD di perusahaan multinasional.",1
+"Halo, gue Rendy, jurnalis di media online nasional.",1
+"Hi, nama saya Sari, chef pastry di hotel bintang lima.",1
+"Hai, perkenalkan saya Tono, sopir taksi online di Jakarta.",1
+"Halo semuanya, saya Wulan, beauty influencer di Instagram.",1
+"Hai, gue Yuda, instruktur yoga di Bali.",1
+"Kenalkan, saya Andi dari Bandung, developer.",1
+"Kenalin gue Rina, mahasiswa IT di UI.",1
+"Perkenalkan diri saya Budi, kerja di Jakarta.",1
+"Nama saya Dian, dari Surabaya, designer.",1
+"Gue Eka, freelancer dari Yogyakarta.",1
+"Saya Fajar, data analyst di startup.",1
+"Hendry di sini, backend developer dari Semarang.",1
+"Indah speaking, content creator dari Medan.",1
+"Joko here, mahasiswa DKV di Bandung.",1
+"Kiki reporting, designer dari Jakarta.",1
+"Hai, kenalan yuk! Saya Andi dari Bandung :)",1
+"Halo semuanya, nama saya Rina, boleh kenalan gak?",1
+"Hi, saya Budi, ada yang bisa bantu saya belajar coding?",1
+"Hai, perkenalkan saya Dian, siapa yang suka desain juga?",1
+"Halo, gue Eka, kenalan dong semuanya!",1
+"Hai, nama saya Fajar, ada yang mau main game bareng?",1
+"Hi everyone, saya Gita, boleh tanya tanya gak?",1
+"Halo, perkenalkan Hendra, ada yang kerja di bidang yang sama?",1
+"Hai semuanya, Indah di sini, kenalan ya!",1
+"Halo, gue Joko, boleh kenalan sama kalian semua gak?",1
+"Hai, nama saya Andi, masih semester 3, intern di startup.",1
+"Halo, saya Rina, mahasiswi ITB, lagi magang di Google.",1
+"Hi, gue Budi, fresh graduate dari UGM, cari kerja nih.",1
+"Hai semuanya, saya Dian, kuliah di UI jurusan Informatika.",1
+"Halo, nama saya Eka, mahasiswi semester 5, intern di Tokopedia.",1
+"Hai, perkenalkan saya Fajar, baru lulus dari ITS, lagi job hunting.",1
+"Hello, saya Gita, mahasiswa ITB, lagi KP di startup.",1
+"Hai, gue Hendra, semester 7, intern di Shopee.",1
+"Halo, nama saya Indah, fresh graduate, lagi cari pengalaman kerja.",1
+"Hi, perkenalkan saya Joko, masih kuliah, part-time freelance developer.",1
+ok,0
+sip,0
+mantap,0
+haha,0
+betul,0
+agree,0
+nice,0
+keren,0
+thanks,0
+sama,0
+iya,0
+betul banget,0
+anjay,0
+wkwkwk,0
+lol,0
+"Andi dari Jakarta nih, ada yang tau cafe enak gak?",0
+"Gue Rina, error nih programnya ga bisa jalan.",0
+"Saya Budi, lagi cari kerja nih, doain ya.",0
+"Halo, Dian nih, kok internet lambat banget ya?",0
+"Hai, Eka dari Bandung, gimana cara install Python?",0
+"Gue Fajar, baru beli laptop baru, enak banget.",0
+"Saya Gita, WiFi kos lambat banget bete deh.",0
+"Halo, Hendra dari Surabaya, game apa yang seru?",0
+"Hai, Indah nih, besok ada deadline tugas stress.",0
+"Gue Joko, mantap dah hasilnya!",0
+"Saya Kiki, cuaca hari ini panas banget ya.",0
+"Halo, Lina dari Medan, makan siang apa ya hari ini?",0
+"Hai, Maya, lagi pusing nih mikirin tugas akhir.",0
+"Gue Nanda, baru install game baru seru banget.",0
+"Saya Oki dari Semarang, kapan ya gajian lagi?",0
+Gimana cara reset password GitHub ya? lupa password.,0
+Baru install VS Code tapi extension-nya gimana ya?,0
+Error terus nih code-nya udah 2 jam ga kelar kelar.,0
+Kok program Python ga bisa jalan ya? ada error.,0
+Gimana cara push ke GitHub? ga bisa terus.,0
+"Database MySQL nge-lag parah, ada yang tau cara fix?",0
+"Docker container ga mau jalan, error port sudah dipakai.",0
+"React state ga update, udah pake useEffect tetap ga bisa.",0
+"Node.js error ENOENT, file-nya udah ada kok.",0
+Git merge conflict gimana cara resolve ya?,0
+"CSS flexbox ga centering, udah pake justify-content tetap ga bisa.",0
+"Python import error module not found, udah install.",0
+"NPM install lama banget, ada cara cepat gak?",0
+"API response 500 terus, backend-nya udah bener kok.",0
+"SSH connection refused, gimana cara fix ya?",0
+"Linux permission denied terus, udah chmod 777.",0
+"TypeScript type error, udah di-cast tetap ga bisa.",0
+"Docker compose up error, network-nya ga connect.",0
+"MongoDB connection timeout, database-nya udah jalan.",0
+"Vite build error, udah clear node_modules tetap ga bisa.",0
+Makan bakso yuk lapar nih!,0
+Otw ke tempat nongkrong nih ada yang mau ikut?,0
+Weekend mau kemana nih ada rencana?,0
+Kapan kumpul lagi ya kangen nih.,0
+Lagi dengerin lagu apa nih temen temen?,0
+Baru nonton film bagus nih recommended banget!,0
+Siapa yang udah nonton film baru?,0
+Game mobile apa yang lagi populer sekarang?,0
+Kemarin ke Ancol seru banget lho.,0
+Baru beli sepatu baru seneng banget!,0
+Cuaca hari ini panas banget ya gerah deh.,0
+Makan siang apa ya hari ini bingung nih.,0
+Baru aja bangun masih ngantuk berat.,0
+Kemana aja lo lama gak ketemu nih.,0
+Baru dapet gajian seneng!,0
+Baru beli mouse baru enak banget dipakenya.,0
+Game apa yang seru buat dimainkan weekend ini?,0
+Mantap jiwa dah hasil karyanya!,0
+Baru install game baru seru banget!,0
+Kemarin jalan-jalan ke mall rame banget orangnya.,0
+Menurut kalian bagusan React atau Vue?,0
+Ada yang tau cafe enak di Bandung?,0
+Harga laptop gaming sekarang mahal banget ya.,0
+Ada rekomendasi serial Netflix gak?,0
+Makan padang mana yang paling enak di Jakarta?,0
+Gimana cara bikin website ya yang responsive?,0
+Wisata ke Bali kapan ya bisa kesana?,0
+Mau beli motor baru nih saran dong motor apa?,0
+Game mobile apa yang recommended buat dimainkan?,0
+Wisata alam mana yang bagus di Jawa? rekomendasi dong.,0
+Gimana cara belajar coding yang efektif ya?,0
+Kapan ya bisa traveling lagi? kangen jalan-jalan.,0
+Makanan favorit kalian apa? share dong.,0
+Wisata ke Lombok kapan ya? pengen ke sana.,0
+Lagi cari resep masakan nih yang gampang.,0
+Kapan wisuda ya? udah ga sabar.,0
+Kapan ya bisa WFH lagi? males ke kantor.,0
+Kapan ya bisa upgrade laptop? uangnya kurang.,0
+Lagi bingung mau pilih jurusan kuliah.,0
+WiFi kos lambat banget bete deh.,0
+Baru beli headphone baru suaranya jernih banget!,0
+Lagi rajin olahraga nih biar sehat.,0
+Baru dapet kabar baik alhamdulillah!,0
+Baru beres pindahan capek banget.,0
+Lagi cari tempat kost nih yang murah.,0
+Udah coba cara yang mana aja? kok masih error.,0
+Lagi rajin-rajinnya nih belajar buat ujian.,0
+Hape gue lowbat terus nih harus charge terus.,0
+Lagi sibuk banget nih kerjaan numpuk.,0
+Hape gue lemot parah harus ganti baru.,0
+Baru beli baju baru ganteng deh.,0
+Bosen nih di rumah terus ga kemana-mana.,0
+Besok kerja lagi semangat!,0
+Besok ada deadline tugas nih stress!,0
+Lagi pusing nih mikirin tugas akhir.,0
+Besok ada workshop jam 7 malem ya semuanya.,0
+Info loker nih ada yang butuh frontend dev.,0
+Minggu depan ada meetup offline di Jakarta.,0
+Besok ada webinar gratis tentang AI jam 3 sore.,0
+Info bootcamp coding gratis batch 5 dibuka.,0
+Besok ada gathering komunitas di cafe市中心.,0
+Minggu ini ada hackathon online hadiah jutaan.,0
+Info beasiswa S2 ke Jepang dibuka sampai bulan depan.,0
+Besok ada sharing session tentang startup jam 2 siang.,0
+Minggu depan ada coding challenge berhadiah laptop.,0
+Wah kenalan dong!,0
+Sama gue juga dari Jakarta.,0
+Wih welcome!,0
+Sip mantap.,0
+Haha kocak banget lo.,0
+Iya bener banget tuh.,0
+Wah keren parah!,0
+Sama nih lagi error juga.,0
+Oke siap noted.,0
+Wah sama dong gue juga.,0
+"Gimana cara debugging yang bener ya? udah pake console.log tetap ga ketemu bug-nya, udah stuck 3 jam nih.",0
+Kapan ya Indonesia bisa punya startup tech yang sebesar Google atau Microsoft? kayaknya butuh waktu lama deh.,0
+"Lagi cari referensi skripsi nih yang topiknya seputar machine learning, ada yang punya rekomendasi jurnal gak?",0
+"Baru aja selesai interview kerja di startup unicorn, hasilnya belum keluar nih deg degan banget.",0
+Gimana ya caranya biar bisa WFH terus tapi gajinya tetap gede? kantor gue ga allow WFH full.,0
+Kemarin coba bikin REST API pake Express.js tapi kok CORS error terus ya? udah add header tetap ga bisa.,0
+"Lagi pengen beli mechanical keyboard yang hotswappable, ada rekomendasi gak yang harganya di bawah 500rb?",0
+"Minggu lalu ke Bandung jalan-jalan, makan batagor sama cuanki enak banget, kapan ya bisa ke sana lagi.",0
+"Udah 2 minggu ini laptop ga mau nyala kadang restart sendiri, udah bawa ke teknisi katanya mainboard-nya bermasalah.",0
+"Baru aja denger podcast tentang cryptocurrency, interesting banget tapi masih bingung mau mulai invest dari mana.",0
+Cek link ini ya @budi https://github.com/trending,0
+Hey @all ada event nih besok jam 7.,0
+Bisa cek https://stackoverflow.com/questions terus search aja.,0
+@rina @dian mau ikut workshop gak besok?,0
+Tutorial lengkap ada di https://developer.mozilla.org/web/docs.,0
+Apa kabare kabeh? lancar ya.,0
+Sedang apa kowe? lagi sibuk gak?,0
+Kuliah ra wingi? absen teko sing sak.,0
+Mau makan apa? soto ayam apa rawon?,0
+Lagi apa nih? main game apa kerja?,0
+Wis makan durung? ayo mangan.,0
+Piye kabare? sehat ya.,0
+Lagi nang endi? kosan opo omah?,0
+Arep nang endi weekend iki? jalan-jalan yok.,0
+Sekolah e gak wingi? absen akeh tenan.,0
+"Halo semuanya, perkenalkan nama saya Andi, saya seorang software developer dari Jakarta yang suka banget ngoding.",1
+"Hai guys, gue Rina, mahasiswa informatika di Bandung, hobi ngoding Python dan main game di waktu luang.",1
+"Selamat pagi, nama saya Budi, kerja sebagai data analyst di Surabaya, senang berkenalan dengan kalian semua.",1
+"Halo, saya Dian dari Medan, bekerja sebagai UI designer di startup tech, nice to meet you all ya.",1
+"Hi everyone, perkenalkan saya Eka, kuliah di UGM jurusan teknik informatika, aktif di komunitas open source.",1
+"Hai, gue Tono dari Solo, sekarang kerja di Bali sebagai web developer, suka banget sama React dan Node.",1
+"Halo semuanya, nama saya Fajar, mahasiswa ITB, hobi coding dan main game, senang bisa kenal kalian.",1
+"Hai, saya Gita, freelance writer dari Yogyakarta, suka nulis artikel tentang teknologi dan lifestyle.",1
+"Selamat sore, saya Hendra, network engineer di Jakarta, salam kenal ya semuanya, senang bergabung di sini.",1
+"Halo, nama saya Indah dari Semarang, content creator di YouTube yang fokus tentang tutorial programming.",1
+"Hai semuanya, gue Joko, mahasiswa DKV di Bandung, suka desain dan editing, masih belajar banyak nih.",1
+"Halo, perkenalkan saya Kiki, designer di startup Jakarta, suka banget bikin UI yang clean dan minimalis.",1
+"Hi, nama saya Maya, data scientist di Jakarta, I enjoy working with AI and machine learning projects.",1
+"Hai, gue Nisa dari Malang, currently studying computer science di Universitas Brawijaya, interested in ML.",1
+"Halo everyone, saya Okta, mahasiswa semester 5 di UNPAD, jurusan sistem informasi, hobi main game.",1
+"Hai, perkenalkan saya Prastyo, backend developer dari Yogyakarta, I code in Python and Go for living.",1
+"Halo, nama saya Rizky dari Padang, sekarang kerja di Jakarta sebagai mobile developer, suka Flutter.",1
+"Hai semuanya, saya Sinta dari Medan, graphic designer yang suka illustration dan digital art.",1
+"Halo, gue Teguh, fresh graduate dari ITS, I am looking for a job in tech industry, wish me luck.",1
+"Hi, nama saya Ulya dari Bandung, mahasiswi kedokteran di UI, semoga bisa jadi dokter yang baik.",1
+"Hai, perkenalkan saya Vina dari Makassar, content strategist di perusahaan tech, suka banget coding.",1
+"Halo semuanya, gue Wawan, system admin di Bandung, I manage servers and cloud infrastructure here.",1
+"Hai, nama saya Yanti, marketing manager di Jakarta, nice to know you all, senang bisa di sini.",1
+"Halo, saya Zaki dari Surabaya, mahasiswa teknik elektro di ITB, hobby is electronics and robotics.",1
+"Hai everyone, perkenalkan saya Arief, full stack developer dari Semarang, I build web apps for living.",1
+"Halo, gue Bela, UI/UX designer di Surabaya, senang berkenalan, suka banget sama design system.",1
+"Hai, nama saya Dani dari Bali, seorang chef yang suka masak makanan Indonesia dan internasional.",1
+"Halo semuanya, saya Evi, mahasiswi akuntansi di UNAIR, I am good with numbers and financial analysis.",1
+"Hi, perkenalkan saya Fadil, data engineer di Jakarta, I work with big data pipelines and ETL processes.",1
+"Hai, gue Gita dari Bogor, kerja sebagai QA engineer di startup, suka test automation dan manual testing.",1
+"Halo semuanya, perkenalkan nama saya Andi, saya seorang software developer dari Jakarta yang sudah berpengalaman 5 tahun di bidang backend development, suka open source dan aktif di GitHub.",1
+"Hai guys, gue Rina, mahasiswa informatika di Bandung, hobi ngoding Python dan main game, aktif di komunitas developer local, senang bisa kenal kalian semua di sini.",1
+"Selamat pagi, nama saya Budi, kerja sebagai data analyst di Surabaya, suka banget sama data visualization dan machine learning, lagi belajar TensorFlow juga nih.",1
+"Halo, saya Dian dari Medan, bekerja sebagai UI designer di startup tech, passion saya di user experience research dan prototype design, senang bergabung.",1
+"Hi everyone, perkenalkan saya Eka, kuliah di UGM jurusan teknik informatika, aktif di komunitas open source, suka kontribusi di GitHub dan belajar hal baru.",1
+"Hai, gue Tono dari Solo, sekarang kerja di Bali sebagai web developer, stack favorit saya React dan Node.js, lagi belajar Go juga untuk backend.",1
+"Halo semuanya, nama saya Fajar, mahasiswa ITB, hobi coding dan main game, aktif di komunitas programming kampus, senang bisa kenal kalian semua.",1
+"Hai, saya Gita, freelance writer dari Yogyakarta, suka nulis artikel tentang teknologi, lifestyle, dan tips programming untuk pemula.",1
+"Selamat sore, saya Hendra, network engineer di Jakarta, salam kenal ya, senang bergabung di sini, suka banget sama dunia networking dan cybersecurity.",1
+"Halo, nama saya Indah dari Semarang, content creator di YouTube yang fokus tentang tutorial programming dan review produk tech terbaru.",1
+"Hai semuanya, gue Joko, mahasiswa DKV di Bandung, suka desain dan editing, aktif di organisasi kampus, masih belajar banyak tentang UI/UX.",1
+"Halo, perkenalkan saya Kiki, designer di startup Jakarta, suka banget bikin UI yang clean dan minimalis, lagi belajar motion design juga nih.",1
+"Hi, nama saya Maya, data scientist di Jakarta, I enjoy working with AI and machine learning, suka analisis data besar dan predictive modeling.",1
+"Hai, gue Nisa dari Malang, currently studying computer science di Universitas Brawijaya, interested in machine learning dan computer vision.",1
+"Halo everyone, saya Okta, mahasiswa semester 5 di UNPAD, jurusan sistem informasi, hobi main game dan ngoding di waktu luang, senang kenal kalian.",1
+"Hai, perkenalkan saya Prastyo, backend developer dari Yogyakarta, I code in Python and Go, suka bikin REST API dan microservices architecture.",1
+"Halo, nama saya Rizky dari Padang, sekarang kerja di Jakarta sebagai mobile developer, suka Flutter dan React Native, lagi belajar Kotlin juga.",1
+"Hai semuanya, saya Sinta dari Medan, graphic designer yang suka illustration, digital art, dan branding design untuk startup lokal.",1
+"Halo, gue Teguh, fresh graduate dari ITS, I am looking for a job in tech industry, interested in software engineering dan product management.",1
+"Hi, nama saya Ulya dari Bandung, mahasiswi kedokteran di UI, semoga bisa jadi dokter yang baik dan suka bantu orang lain.",1
+"Halo semuanya, perkenalkan nama saya Andi, saya seorang software developer dari Jakarta yang sudah berpengalaman 5 tahun di bidang backend development, saya suka open source dan aktif di komunitas GitHub, senang bisa kenal kalian semua di sini.",1
+"Hai guys, gue Rina, mahasiswa informatika di Bandung, hobi ngoding Python dan main game, aktif di komunitas developer local, suka sharing ilmu dan belajar dari yang lain, senang bisa kenal kalian semua di sini.",1
+"Selamat pagi, nama saya Budi, kerja sebagai data analyst di Surabaya, suka banget sama data visualization dan machine learning, lagi belajar TensorFlow juga nih, semoga bisa kontribusi di project bareng.",1
+"Halo, saya Dian dari Medan, bekerja sebagai UI designer di startup tech, passion saya di user experience research dan prototype design, suka banget eksplorasi design system baru, senang bergabung di sini.",1
+"Hi everyone, perkenalkan saya Eka, kuliah di UGM jurusan teknik informatika, aktif di komunitas open source, suka kontribusi di GitHub dan belajar hal baru, lagi fokus sama web development dan cloud computing.",1
+"Hai, gue Tono dari Solo, sekarang kerja di Bali sebagai web developer, stack favorit saya React dan Node.js, lagi belajar Go juga untuk backend, suka banget sama clean code dan best practices.",1
+"Halo semuanya, nama saya Fajar, mahasiswa ITB, hobi coding dan main game, aktif di komunitas programming kampus, suka hackathon dan coding competition, senang bisa kenal kalian semua di sini.",1
+"Hai, saya Gita, freelance writer dari Yogyakarta, suka nulis artikel tentang teknologi, lifestyle, dan tips programming untuk pemula, aktif di Medium dan beberapa platform writing lainnya.",1
+"Selamat sore, saya Hendra, network engineer di Jakarta, salam kenal ya, senang bergabung di sini, suka banget sama dunia networking dan cybersecurity, lagi belajar ethical hacking juga nih.",1
+"Halo, nama saya Indah dari Semarang, content creator di YouTube yang fokus tentang tutorial programming dan review produk tech terbaru, suka banget sharing knowledge dan bantu pemula belajar coding.",1
